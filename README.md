@@ -4,8 +4,6 @@
 
 Estudante de Engenharia de Software (UTFPR) · [LinkedIn](https://linkedin.com/in/samuel-andrei) · [E-mail](mailto:samuelandreit.teixeira@gmail.com)
 
-**Aberto a:** vagas de Engenheiro Full Stack e Engenheiro de IA · projetos de software sob medida
-
 ---
 
 ## Resultados em clientes
