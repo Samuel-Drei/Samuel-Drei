@@ -24,7 +24,6 @@ Estudante de Engenharia de Software (UTFPR) · [LinkedIn](https://linkedin.com/i
 - Cerca de 16 pessoas usam: 3 SDRs, 10 vendedores e 2 a 3 donos.
 - Estimativa de **375 a 700 horas por ano** poupadas. A assinatura do Revenda Mais continua, então aqui o ganho é tempo e visão do negócio.
 
-**Somando os dois:** mais de **R$ 25 mil por ano** economizados (licenças e horas de trabalho) e mais de **600 horas por ano** poupadas.
 
 ### Assistente de documentação para ERP: GT Sistemas
 Responde dúvidas do ERP com busca vetorial, reranking por LLM e resposta ancorada na documentação. [Código](https://github.com/Samuel-Drei/rag-gtsistemas) · [demo ao vivo](https://gtsistemas.streamlit.app/) · [vídeo](https://youtu.be/PCBBV0heSv8)
@@ -40,36 +39,14 @@ Responde dúvidas do ERP com busca vetorial, reranking por LLM e resposta ancora
 
 ---
 
-## 12 sistemas em produção
-
-| Sistema | O que é |
-|---|---|
-| TR CRM | CRM e acompanhamento de leads de uma concessionária |
-| Baú do End | Memória compartilhada entre agentes de IA, via MCP |
-| Realiza | Aplicativo mobile, iOS e Android |
-| Acerta Mais | Sistema de promoções: app mobile e painel web |
-| Help Me | Plataforma para prestadores de serviço, com painel administrativo |
-| Media Hub | Sistema para agências de marketing |
-| Quantex | Sistema de gestão de produtos dentro do site |
-| Physiotech | Sistema de gestão |
-| Plenos | Site com back-end |
-| Tezla Hotel | Site com tracking e analytics |
-| GT Sistemas | Assistente RAG e hardening da infraestrutura |
-| Assistente RAG | Busca em documentos com resposta gerada por LLM |
-
 ## Como trabalho
 
 1. **Mapeio o processo** com quem executa e anoto o ponto de partida: minutos, erros e custo.
-2. **Coloco uma versão funcionando na mão do time**, não uma demonstração.
+2. **Coloco uma versão funcionando na mão do time**.
 3. **Meço contra o ponto de partida.** Se o número não se mexe, eu digo.
-4. **Documento e entrego**, para o time não depender de mim.
+4. **Documento e entrego**
 
-**O que eu não faço:** publicar resultado que não sei explicar como foi medido, apresentar estimativa como medição (estimativas vêm marcadas) e deixar servidor com porta aberta sem necessidade.
 
 ## Stack
 
 Python · JavaScript · API REST · LLM · prompt engineering · RAG · agentes · MCP · n8n · PostgreSQL · Docker · hardening de servidores
-
----
-
-<sub>**Como estimei os números.** Licenças: R$ 1.600 para R$ 800 por mês no Sucatão é o valor real do cliente, e a segunda ferramenta vem da conta dele. Horas: TR Motors, 20 a 30 min por dia no financeiro e 5 a 10 min por dia para cada um dos 13 vendedores e SDRs; Sucatão, 45 a 60 min por dia de quem lança notas e 10 a 15 min por dia do motorista; 22 dias úteis por mês. Em reais, usei R$ 25 por hora como premissa. São estimativas, e os tempos reais virão nas próximas versões.</sub>
